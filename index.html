@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kay's Birthday Countdown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">Kay Countdown</a>
+      <nav class="nav-menu" aria-label="Primary">
+        <a href="#upcoming">Upcoming Birthdays</a>
+        <a href="#create-new">Create New</a>
+        <a href="#settings">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-countdown" id="home">
+      <div class="hero-copy">
+        <p class="hero-kicker">Celebration Countdown</p>
+        <h1 class="hero-title">Kay's Birthday Splash</h1>
+        <p class="hero-subtitle">countdown to twenty-fineeee!!</p>
+        <button class="cta-button" id="startCountdownBtn" type="button">Start My Countdown</button>
+      </div>
+
+      <article class="hero-timer-card" aria-live="polite">
+        <img id="heroPhoto" class="hero-photo" src="kay.jpg" alt="Birthday profile" />
+        <p class="hero-next-label">Next Birthday</p>
+        <h2 id="heroName">Kay Idung</h2>
+        <p id="heroTurning" class="hero-turning"></p>
+
+        <div class="timer-grid">
+          <div class="timer-unit">
+            <span id="daysValue" class="timer-value">0</span>
+            <small>Days</small>
+          </div>
+          <div class="timer-unit">
+            <span id="hoursValue" class="timer-value">0</span>
+            <small>Hours</small>
+          </div>
+          <div class="timer-unit">
+            <span id="minutesValue" class="timer-value">0</span>
+            <small>Minutes</small>
+          </div>
+          <div class="timer-unit">
+            <span id="secondsValue" class="timer-value">0</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+
+        <p id="heroDate" class="hero-date"></p>
+      </article>
+    </section>
+
+    <section id="upcoming" class="content-section">
+      <div class="section-header">
+        <h2>Upcoming Birthdays</h2>
+      </div>
+      <div class="cards-grid" id="birthdayList"></div>
+    </section>
+
+    <section id="create-new" class="content-section panel">
+      <div class="section-header">
+        <h2>Create New</h2>
+      </div>
+      <form id="createForm" class="create-form">
+        <label>
+          Name
+          <input id="newName" type="text" placeholder="e.g. Maya" required />
+        </label>
+        <label>
+          Birth Date
+          <input id="newBirthDate" type="date" required />
+        </label>
+        <label>
+          Upload Photo
+          <input id="newPhotoFile" type="file" accept="image/*" required />
+        </label>
+        <button type="submit" class="small-action">Add Birthday</button>
+      </form>
+    </section>
+
+    <section id="settings" class="content-section panel">
+      <div class="section-header">
+        <h2>Settings</h2>
+      </div>
+      <div class="settings-grid">
+        <label>
+          Pink Theme
+          <input id="pinkColor" type="color" value="#ff5fa2" />
+        </label>
+        <label>
+          Green Theme
+          <input id="greenColor" type="color" value="#20c57a" />
+        </label>
+        <button id="resetTheme" type="button" class="small-action alt">Reset Colors</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about-kay">
+    <a href="#home">About Kay</a>
+    <div class="social-links" aria-label="Social media">
+      <a href="https://www.instagram.com/kay_idung" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM18 6.5a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+      </a>
+      <a href="https://x.com/KayIdung" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
